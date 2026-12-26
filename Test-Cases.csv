@@ -1,0 +1,229 @@
+﻿Test Case ID,Module,Test Type,Test Scenario,Preconditions,Test Steps,Test Data,Expected Result,Actual Result,Status,Severity,Priority,Defect ID,Comments
+TC-REG-001,Registration,Positive,Register with valid mandatory details,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Register with valid mandatory details.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-REG-002,Registration,Negative,Submit with all fields blank,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Submit with all fields blank.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-REG-003,Registration,Negative,Submit with missing name,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Submit with missing name.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-REG-004,Registration,Negative,Submit with missing email,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Submit with missing email.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-REG-005,Registration,Negative,Enter invalid email format,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Enter invalid email format.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-REG-006,Registration,Positive,Enter password below minimum length,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Enter password below minimum length.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-REG-007,Registration,Negative,Password and confirm password mismatch,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Password and confirm password mismatch.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-REG-008,Registration,Negative,Register with an already-used email,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Register with an already-used email.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-REG-009,Registration,Positive,Enter email with leading/trailing spaces,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Enter email with leading/trailing spaces.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-REG-010,Registration,Positive,Verify registration confirmation,Application is accessible; required dummy test data is available.,"1. Navigate to Registration.
+2. Verify registration confirmation.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-AUTH-011,Login and Access,Positive,Login with valid customer credentials,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Login with valid customer credentials.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-AUTH-012,Login and Access,Negative,Login with incorrect password,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Login with incorrect password.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-AUTH-013,Login and Access,Negative,Login with unregistered email,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Login with unregistered email.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-AUTH-014,Login and Access,Negative,Submit login with blank fields,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Submit login with blank fields.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-AUTH-015,Login and Access,Positive,Verify password is masked,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Verify password is masked.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-AUTH-016,Login and Access,Positive,Logout from customer account,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Logout from customer account.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-AUTH-017,Login and Access,Positive,Open protected page after logout,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Open protected page after logout.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-AUTH-018,Login and Access,Negative,Customer attempts to open admin page,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Customer attempts to open admin page.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-AUTH-019,Login and Access,Positive,Admin login redirects to admin dashboard,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Admin login redirects to admin dashboard.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-AUTH-020,Login and Access,Positive,Customer login redirects to customer area,Application is accessible; required dummy test data is available.,"1. Navigate to Login and Access.
+2. Customer login redirects to customer area.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-021,Products and Search,Positive,Open product listing page,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Open product listing page.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-022,Products and Search,Positive,Open product details,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Open product details.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-023,Products and Search,Positive,Search exact product name,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Search exact product name.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-024,Products and Search,Positive,Search partial product name,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Search partial product name.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-025,Products and Search,Negative,Search with no matching product,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Search with no matching product.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-PROD-026,Products and Search,Positive,Search using special characters,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Search using special characters.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-027,Products and Search,Positive,Filter products by category,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Filter products by category.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-028,Products and Search,Boundary,Filter products by price,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Filter products by price.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-029,Products and Search,Boundary,Sort price low to high,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Sort price low to high.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-PROD-030,Products and Search,Positive,Verify out-of-stock indication,Application is accessible; required dummy test data is available.,"1. Navigate to Products and Search.
+2. Verify out-of-stock indication.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-031,Cart,Positive,Add one product to cart,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Add one product to cart.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-032,Cart,Positive,Add multiple products to cart,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Add multiple products to cart.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-033,Cart,Positive,Add same product more than once,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Add same product more than once.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-034,Cart,Positive,Remove product from cart,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Remove product from cart.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-035,Cart,Boundary,Update product quantity,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Update product quantity.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-036,Cart,Boundary,Set quantity to zero,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Set quantity to zero.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-CART-037,Cart,Boundary,Enter negative quantity,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Enter negative quantity.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-CART-038,Cart,Boundary,Enter non-numeric quantity,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Enter non-numeric quantity.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-CART-039,Cart,Positive,Verify cart count,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Verify cart count.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-040,Cart,Positive,Verify subtotal calculation,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Verify subtotal calculation.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-041,Cart,Positive,Refresh cart and verify persistence,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Refresh cart and verify persistence.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-CART-042,Cart,Negative,Verify empty cart message,Application is accessible; required dummy test data is available.,"1. Navigate to Cart.
+2. Verify empty cart message.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-043,Checkout and Orders,Negative,Checkout with non-empty cart,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Checkout with non-empty cart.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-044,Checkout and Orders,Negative,Checkout with empty cart,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Checkout with empty cart.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-045,Checkout and Orders,Negative,Submit checkout with required fields blank,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Submit checkout with required fields blank.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-046,Checkout and Orders,Negative,Enter invalid shipping address,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Enter invalid shipping address.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-047,Checkout and Orders,Positive,Verify order total,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Verify order total.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ORD-048,Checkout and Orders,Positive,Complete payment using sandbox data,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Complete payment using sandbox data.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ORD-049,Checkout and Orders,Negative,Handle declined sandbox payment,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Handle declined sandbox payment.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-050,Checkout and Orders,Positive,Prevent duplicate order on repeated click,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Prevent duplicate order on repeated click.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ORD-051,Checkout and Orders,Negative,Session expires during checkout,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Session expires during checkout.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ORD-052,Checkout and Orders,Positive,Verify order confirmation,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Verify order confirmation.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ORD-053,Checkout and Orders,Positive,Verify order in order history,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Verify order in order history.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ORD-054,Checkout and Orders,Positive,Open order details,Application is accessible; required dummy test data is available.,"1. Navigate to Checkout and Orders.
+2. Open order details.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-055,Admin,Positive,Open admin dashboard,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Open admin dashboard.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-056,Admin,Positive,Add product with valid details,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Add product with valid details.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-057,Admin,Negative,Save product with mandatory fields blank,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Save product with mandatory fields blank.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-ADM-058,Admin,Positive,Update product details,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Update product details.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-059,Admin,Positive,Delete product after confirmation,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Delete product after confirmation.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-060,Admin,Positive,Cancel product deletion,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Cancel product deletion.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-061,Admin,Positive,Add product category,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Add product category.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-062,Admin,Positive,View all orders,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. View all orders.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-063,Admin,Positive,Update order status,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Update order status.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-ADM-064,Admin,Negative,Customer attempts admin functions,Application is accessible; required dummy test data is available.,"1. Navigate to Admin.
+2. Customer attempts admin functions.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-UI-065,Profile and UI,Positive,View user profile,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. View user profile.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-066,Profile and UI,Positive,Update profile with valid details,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Update profile with valid details.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-067,Profile and UI,Negative,Enter invalid email in profile,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Enter invalid email in profile.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-UI-068,Profile and UI,Negative,Submit profile with mandatory fields blank,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Submit profile with mandatory fields blank.
+3. Observe and record the result.",Use approved dummy data only.,The application should safely reject the invalid action and display a clear validation/error message.,,Not Run,To be assessed,Medium,,
+TC-UI-069,Profile and UI,Positive,Verify header navigation,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Verify header navigation.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-070,Profile and UI,Positive,Verify footer links,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Verify footer links.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-071,Profile and UI,Positive,Browser back and forward navigation,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Browser back and forward navigation.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-072,Profile and UI,Positive,Desktop layout check,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Desktop layout check.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-073,Profile and UI,Positive,Tablet layout check,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Tablet layout check.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-074,Profile and UI,Positive,Mobile layout check,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Mobile layout check.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-075,Profile and UI,Positive,Check text overlap and clipping,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Check text overlap and clipping.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,
+TC-UI-076,Profile and UI,Positive,Check product images load,Application is accessible; required dummy test data is available.,"1. Navigate to Profile and UI.
+2. Check product images load.
+3. Observe and record the result.",Use approved dummy data only.,The application should behave as specified and display the correct result.,,Not Run,To be assessed,Medium,,

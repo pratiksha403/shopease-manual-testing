@@ -1,0 +1,9 @@
+﻿Requirement ID,Requirement,Mapped Test Cases,Coverage Notes
+REQ-01,Customer registration,TC-REG-001 to TC-REG-010,Designed coverage
+REQ-02,Customer login and session handling,TC-AUTH-001 to TC-AUTH-010,Designed coverage
+REQ-03,Role-based access control,TC-AUTH-008 to TC-AUTH-010; admin cases,Designed coverage
+REQ-04,"Product listing, search and filters",TC-PROD-001 to TC-PROD-010,Designed coverage
+REQ-05,Cart management and calculations,TC-CART-001 to TC-CART-012,Designed coverage
+REQ-06,Checkout and payment handling,TC-ORD-001 to TC-ORD-012,Designed coverage
+REQ-07,Admin product and order management,TC-ADM-001 to TC-ADM-010,Designed coverage
+REQ-08,Profile and responsive UI,TC-UI-001 to TC-UI-012,Designed coverage
